@@ -1,0 +1,16 @@
+HOST=harbor-x86_64-linux
+STARTED=2026-12-30T08:12:39Z
+ENDED=2026-12-30T08:13:26Z
+RC=0
+PEAK_RSS_KB=7008076
+⚠ [18250/18254] Built SpitzerSlab.Theorems (9.8s)
+warning: SpitzerSlab/Theorems.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18254] Ran SpitzerSlab.Theorems:irArts
+warning: SpitzerSlab/Theorems.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18252/18254] Built SpitzerSlab (6.1s)
+Build completed successfully (18254 jobs).
+'SpitzerSlab.root_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpitzerSlab.root_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpitzerSlab.compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpitzerSlab.one_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpitzerSlab.matched_error' depends on axioms: [propext, Classical.choice, Quot.sound]

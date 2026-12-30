@@ -1,0 +1,1 @@
+LEANCHECKER_OK (exit 0)

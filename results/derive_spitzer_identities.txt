@@ -1,0 +1,27 @@
+OK  spitzer_poisson_eq: residual = 0
+OK  spitzer_hydrostatic_eq: residual = 0
+OK  E_rho_divergence: residual = 0
+OK  linearized_continuity_phase: residual = 0
+OK  linearized_vertical_force: residual = 0
+OK  ymom_Qh_sign: residual = 0
+OK  E_adjoint_ibp: residual = 0
+OK  variational_pairing_identity: residual = 0
+OK  birman_schwinger_factorization: residual = 0
+OK  superpartner_free_laplacian: residual = 0
+OK  Hf_eigenvalue: residual = 0
+OK  Hw_eigenvalue: residual = 0
+OK  w_from_fprime: residual = 0
+OK  Qf_eigenvalue: residual = 0
+OK  Ew_formula: residual = 0
+OK  moment_ibp_tanh2: residual = 0
+OK  moment_ibp_tanh4: residual = 0
+OK  f_Ew_inner_product: residual = 0
+OK  2x2_off_diagonal_g: residual = 0
+OK  2x2_upper_B2_coeff: residual = 0
+OK  discarded_norm_D: residual = 0
+OK  jacobi_magnetic_form_ibp: residual = 0
+OK  root_char_poly: residual = 0
+OK  root_plateau_t0: residual = 0
+OK  remainder_shift_id: residual = 0
+OK  t0_conjugate_tail_ode: residual = 0
+ALL 26 EXACT SYMPY IDENTITIES VERIFIED WITH ZERO RESIDUAL.

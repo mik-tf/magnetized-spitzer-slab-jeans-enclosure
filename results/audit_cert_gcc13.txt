@@ -1,0 +1,24 @@
+=== Compiler ===
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+=== Disassembly FMA / hwsqrt / x87 check (-O0 and -O2) ===
+spitzer_cert_O0: FMA=0 hwsqrt=0 x87=0
+spitzer_cert_O2: FMA=0 hwsqrt=0 x87=0
+=== Undefined symbols (zero libm) ===
+                 w __cxa_finalize@GLIBC_2.2.5
+                 U exit@GLIBC_2.2.5
+                 U __fprintf_chk@GLIBC_2.3.4
+                 w __gmon_start__
+                 w _ITM_deregisterTMCloneTable
+                 w _ITM_registerTMCloneTable
+                 U __libc_start_main@GLIBC_2.34
+                 U __printf_chk@GLIBC_2.3.4
+                 U __snprintf_chk@GLIBC_2.3.4
+                 U __stack_chk_fail@GLIBC_2.4
+                 U strcmp@GLIBC_2.2.5
+                 U strtod@GLIBC_2.2.5
+=== Payload SHA256 ===
+Parity: -O0 == -O2 == UBSan
+SHA256(-O0)=34933293dfc73ad0d67a0cc20ddc6ca15546eaa782b6439780630afadb19a7c0
+SHA256(-O2)=34933293dfc73ad0d67a0cc20ddc6ca15546eaa782b6439780630afadb19a7c0
+SHA256(UBSan)=34933293dfc73ad0d67a0cc20ddc6ca15546eaa782b6439780630afadb19a7c0
+SHA256(UBSan+ASan)=34933293dfc73ad0d67a0cc20ddc6ca15546eaa782b6439780630afadb19a7c0

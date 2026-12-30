@@ -1,0 +1,32 @@
+{
+  "title": "Magnetized Spitzer Isothermal Slab: Rank-One Instability Uniqueness, Matched Two-Sided Enclosure, and Exact 1/t Coefficient",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/magnetized-spitzer-slab-jeans-enclosure",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We prove a sharp variational and spectral characterization of linear Jeans instability for the magnetized Spitzer isothermal self-gravitating slab with equilibrium density rho_0(y) = p_0(y) = sech^2(y) (c_s = 1, 4*pi*G = 2) threaded by a uniform horizontal magnetic field B_0 x_hat (t = B_0^2 &gt;= 0). Rotating the horizontal Lagrangian phase reduces perturbations proportional to exp(i*k*x + s*tau) (k &gt; 0) to maximizing the self-adjoint energy functional &lt;h, Q h&gt;_X - t b(v) (with b(v) omitted at t = 0) over norm(x)_X^2 + norm(v)_X^2 = 1 in X = L^2(R, rho_0 dy). Supersymmetric factorization of H - 2 rho_0 and the Birman-Schwinger principle establish rank-one positivity of Q, yielding a unique simple growing mode r(t) = s^2 &gt; 0 for 0 &lt; k &lt; 1 and none for k &gt;= 1, strict decrease r'(t) &lt; 0 for t &gt; 0, and an H^1-regular right derivative r'(0+) &lt; 0. Using the unique positive mode f proportional to sech^k(y) and its magnetic eigenpartner w = f'/norm(f')_X, we prove the matched two-sided enclosure P &lt; R(L) &lt;= r(t) &lt;= R(U) &lt;= P*(1 + 1/m) for all t &gt;= 0 and 0 &lt; k &lt; 1, together with the explicit nonasymptotic remainder bound -g^2*(a + D + g^2/(Ct))/(Ct)^2 &lt;= r(t) - (P + g^2/(Ct)) &lt;= 0 for all t &gt; 0. Five core algebraic and operator inequalities are formalized in Lean 4 without sorry, supported by 26 zero-residual symbolic identities, Gauss-Jacobi numerical trial checks, and a zero-libm C99 interval certifier (-O0 == -O2 == UBSan, zero FMA).</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Spitzer isothermal slab",
+    "Jeans instability",
+    "magnetohydrodynamics",
+    "Birman-Schwinger principle",
+    "Rayleigh-Ritz enclosure",
+    "Lean 4",
+    "interval arithmetic"
+  ],
+  "language": "eng"
+}

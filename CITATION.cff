@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or research paper, please cite both the code archive and the accompanying article."
+title: "Magnetized Spitzer Isothermal Slab: Verification Code, Lean 4 Formalization, and C99 Interval Certifier"
+type: software
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/magnetized-spitzer-slab-jeans-enclosure"
+license: MIT
+keywords:
+  - Spitzer isothermal slab
+  - Jeans instability
+  - magnetohydrodynamics
+  - Birman-Schwinger principle
+  - Rayleigh-Ritz enclosure
+  - Lean 4
+  - interval arithmetic
+preferred-citation:
+  type: article
+  title: "Magnetized Spitzer Isothermal Slab: Rank-One Instability Uniqueness, Matched Two-Sided Enclosure, and Exact 1/t Coefficient"
+  authors:
+    - family-names: Perreault
+      given-names: Michaël
+      orcid: "https://orcid.org/0009-0003-0017-7658"
+      affiliation: Independent researcher
+  year: 2026
+  url: "https://github.com/mik-tf/magnetized-spitzer-slab-jeans-enclosure"

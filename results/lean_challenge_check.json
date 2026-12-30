@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "242ac7b75d25b28a467b8ceaefd1087ce5a1fc5574369ba48ea845b04a53b85b",
+  "lines": 42,
+  "theorems": [
+    "SpitzerSlab.root_mono",
+    "SpitzerSlab.root_plateau",
+    "SpitzerSlab.compression",
+    "SpitzerSlab.one_direction",
+    "SpitzerSlab.matched_error"
+  ],
+  "modules": [
+    "SpitzerSlab.Theorems"
+  ],
+  "axioms": {
+    "SpitzerSlab.root_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpitzerSlab.root_plateau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpitzerSlab.compression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpitzerSlab.one_direction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpitzerSlab.matched_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}

@@ -1,0 +1,5 @@
+'SpitzerSlab.root_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpitzerSlab.root_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpitzerSlab.compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpitzerSlab.one_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpitzerSlab.matched_error' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -2,7 +2,9 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822575.svg)](https://doi.org/10.5281/zenodo.25822575)
 
 A variational, spectral, Lean 4, and directed-rounding C99 proof for linearized ideal isothermal magnetohydrodynamic Jeans instability of the Spitzer equilibrium `\rho_0(y) = \mathrm{sech}^2 y` threaded by a uniform horizontal magnetic field `B_0 \hat{x}` (`t = B_0^2 >= 0`, unit magnetic permeability, parallel wavenumber `0 < k < 1`).
 

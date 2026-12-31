@@ -2,7 +2,7 @@
 title: "Magnetized Spitzer Isothermal Slab: Rank-One Instability Uniqueness, Matched Two-Sided Enclosure, and Exact 1/t Coefficient"
 author: "Michaël Perreault"
 description: "A variational, spectral, Lean 4, and directed-rounding C99 proof of rank-one instability uniqueness, strict magnetic monotonicity, matched two-sided growth-rate enclosure, and an exact 1/t coefficient with O(1/t^2) remainder for the magnetized Spitzer isothermal self-gravitating slab."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 76E25, 85A30, 34L15, 49R05.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822575](https://doi.org/10.5281/zenodo.25822575). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -358,7 +358,7 @@ Three scope boundaries define the limits of this result. First, the analysis gov
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/magnetized-spitzer-slab-jeans-enclosure; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/magnetized-spitzer-slab-jeans-enclosure (DOI: 10.5281/zenodo.25822575).
 
 The repository includes the Lean 4 formalization (`lean/Challenge.lean`, `lean/SpitzerSlab/Theorems.lean`, `lean/AxiomsCheck.lean`), symbolic verification script (`code/derive_spitzer_identities.py`), Gauss-Jacobi and finite-difference spectral cross-check (`code/verify_spitzer_spectral.py`), zero-libm C99 interval certifier (`code/spitzer_cert.c`), replay script (`code/replay.sh`), figure scripts (`figures/make_figures.py`, `intro/figures/make_intro_figure.py`), and archived verification logs in `results/` with dual-compiler audits (`results/audit_cert.txt`, `results/audit_cert_gcc13.txt`) and SHA-256 checksums in `results/SHA256SUMS`.
 

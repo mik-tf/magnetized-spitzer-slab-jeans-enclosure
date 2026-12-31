@@ -2,7 +2,7 @@
 title: "How a Magnetic Field Slows a Collapsing Gas Sheet Without Stopping It"
 author: "Michaël Perreault"
 description: "A plain-English introduction to rank-one Jeans instability uniqueness, two-sided magnetic growth-rate enclosure, and strong-field asymptotic decay for parallel linear modes in the magnetized Spitzer isothermal slab."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Spitzer isothermal slab, Jeans instability, magnetic tension, variational bound, asymptotic expansion, computer-assisted proof.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822575](https://doi.org/10.5281/zenodo.25822575). Preprint. CC BY 4.0.*
 
 # Sliding along field lines, bending across them {#sec.intro}
 
